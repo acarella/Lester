@@ -21,7 +21,9 @@ Lester is a lightweight, drop-in network traffic inspector built with SwiftUI. T
 
 ## Installation
 
-Add Lester to your project via Swift Package Manager:
+### Swift Package Manager
+
+Add Lester to your project via SPM:
 
 ```swift
 dependencies: [
@@ -30,6 +32,16 @@ dependencies: [
 ```
 
 Then add `"Lester"` to your target's dependencies.
+
+### CocoaPods
+
+Add Lester to your `Podfile`:
+
+```ruby
+pod 'Lester', '~> 1.0'
+```
+
+Then run `pod install`.
 
 ## Quick Start
 
