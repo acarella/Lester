@@ -25,7 +25,7 @@ Add Lester to your project via Swift Package Manager:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/yourusername/Lester.git", from: "1.0.0")
+    .package(url: "https://github.com/acarella/Lester.git", from: "1.0.0")
 ]
 ```
 
